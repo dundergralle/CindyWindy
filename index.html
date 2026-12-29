@@ -184,7 +184,7 @@ h1 { color:#fff1e0; letter-spacing:0; text-shadow:0 3px 0 #5e0817, 0 8px 22px rg
   check(); addEventListener('resize', check);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(check);
 })();
-// ===== 🍒 flyger runt: emojin ritas en gång och återanvänds, 30 bilder/s, pausar när sidan inte syns =====
+// ===== 🌲 flyger runt: emojin ritas en gång och återanvänds, 30 bilder/s, pausar när sidan inte syns =====
 (function () {
   var c = document.getElementById('fx'), ctx = c.getContext('2d');
   var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -193,7 +193,7 @@ h1 { color:#fff1e0; letter-spacing:0; text-shadow:0 3px 0 #5e0817, 0 8px 22px rg
   var dpr = Math.min(window.devicePixelRatio || 1, lite ? 1.5 : 2), W, H, list = [], N = lite ? 42 : 60;
   var S = 56, sp = document.createElement('canvas'); sp.width = sp.height = Math.ceil(S * dpr);
   var g = sp.getContext('2d'); g.scale(dpr, dpr); g.textAlign = 'center'; g.textBaseline = 'middle';
-  g.font = '44px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif'; g.fillText('🍒', S / 2, S / 2 + 2);
+  g.font = '44px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif'; g.fillText('🌲', S / 2, S / 2 + 2);
   function resize() {
     var w = innerWidth, h = innerHeight;
     if (W) list.forEach(function (o) { o.x *= w / W; o.y *= h / H; });
