@@ -190,10 +190,10 @@ h1 { color:#fff1e0; letter-spacing:0; text-shadow:0 3px 0 #5e0817, 0 8px 22px rg
   var still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var inApp = /Instagram|FBAN|FBAV|FB_IAB|musical_ly|TikTok|Bytedance|Snapchat/i.test(navigator.userAgent || '');
   var lite = inApp || (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 3;
-  var dpr = Math.min(window.devicePixelRatio || 1, lite ? 1.5 : 2), W, H, list = [], N = lite ? 42 : 60;
-  var S = 56, sp = document.createElement('canvas'); sp.width = sp.height = Math.ceil(S * dpr);
+  var dpr = Math.min(window.devicePixelRatio || 1, lite ? 1.5 : 2), W, H, list = [], N = lite ? 9 : 12;
+  var S = 280, sp = document.createElement('canvas'); sp.width = sp.height = Math.ceil(S * dpr);
   var g = sp.getContext('2d'); g.scale(dpr, dpr); g.textAlign = 'center'; g.textBaseline = 'middle';
-  g.font = '44px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif'; g.fillText('🌲', S / 2, S / 2 + 2);
+  g.font = '220px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif'; g.fillText('🌲', S / 2, S / 2 + 2);
   function resize() {
     var w = innerWidth, h = innerHeight;
     if (W) list.forEach(function (o) { o.x *= w / W; o.y *= h / H; });
@@ -205,7 +205,7 @@ h1 { color:#fff1e0; letter-spacing:0; text-shadow:0 3px 0 #5e0817, 0 8px 22px rg
   for (var i = 0; i < N; i++) {
     var d = Math.random(), a = Math.random() * 6.28, v = 0.6 + d * 1.1;
     list.push({ x: (i % cols + Math.random()) * W / cols, y: (Math.floor(i / cols) + Math.random()) * H / rows,
-      s: 22 + d * 30, a: 0.6 + d * 0.4, vx: Math.cos(a) * v, vy: Math.sin(a) * v,
+      s: (22 + d * 30) * 10, a: 0.6 + d * 0.4, vx: Math.cos(a) * v, vy: Math.sin(a) * v,
       r: (Math.random() - 0.5) * 1.6, spin: (Math.random() - 0.5) * 0.05, w: Math.random() * 6.28 });
   }
   list.sort(function (p, q) { return p.s - q.s; });
